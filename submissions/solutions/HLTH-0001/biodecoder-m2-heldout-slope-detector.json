@@ -67,5 +67,6 @@
     ]
   },
   "artifact_file": "artifacts/biodecoder-m2-heldout-slope-detector/heldout_report.json",
-  "proof_file": "artifacts/biodecoder-m2-heldout-slope-detector/heldout_detection.py"
+  "proof_file": "artifacts/biodecoder-m2-heldout-slope-detector/heldout_detection.py",
+  "replication_of": "HLTH-0001/jakeybakeypants-hlth-0001-m2-causal-nowcast"
 }
